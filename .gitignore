@@ -1,0 +1,17 @@
+.vscode/
+data/
+models/
+output/live_demo/
+
+frontend/node_modules/
+frontend/build/
+frontend/.cache/
+frontend/.vscode/
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+.env
+.env.*
