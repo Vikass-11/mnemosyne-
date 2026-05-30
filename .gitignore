@@ -2,11 +2,18 @@
 data/
 models/
 output/live_demo/
+output/frequency_bands.png
+output/raw_eeg_plot.png
+output/raw_vs_filtered.png
 
 frontend/node_modules/
 frontend/build/
 frontend/.cache/
 frontend/.vscode/
+frontend/README.md
+frontend/src/App.test.js
+frontend/src/logo.svg
+frontend/src/setupTests.js
 
 __pycache__/
 *.pyc
