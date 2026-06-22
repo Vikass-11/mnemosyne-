@@ -4,7 +4,7 @@ import { BarChart, Bar, XAxis, YAxis, ResponsiveContainer, Cell } from "recharts
 import "./App.css";
 
 const WS_URL = "ws://localhost:8000/ws/brain";
-const API_URL = "http://localhost:8000";
+const API_URL = "https://mnemosyne-8xth.onrender.com";
 
 const STATE_COLORS = {
   CALM: "#0984E3",
