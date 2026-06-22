@@ -3,7 +3,7 @@ import { useState, useEffect, useRef } from "react";
 import { BarChart, Bar, XAxis, YAxis, ResponsiveContainer, Cell } from "recharts";
 import "./App.css";
 
-const WS_URL = "ws://localhost:8000/ws/brain";
+const WS_URL = "wss://mnemosyne-8xth.onrender.com/ws/brain";
 const API_URL = "https://mnemosyne-8xth.onrender.com";
 
 const STATE_COLORS = {
